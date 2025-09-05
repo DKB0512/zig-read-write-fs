@@ -1,0 +1,15 @@
+.{
+    .name = .zig_read_write_fs,
+
+    .version = "0.0.1",
+
+    .minimum_zig_version = "0.15.0",
+
+    .fingerprint = 0x327124d39fa6bf10,
+
+    .paths = .{
+        "build.zig", "build.zig.zon", "src",
+    },
+
+    // No dependencies.
+}
